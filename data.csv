@@ -1,0 +1,73 @@
+text,label,language,split
+Your bank account is blocked. Send your OTP now to unblock it,1,English,train
+Congratulations you won a prize of Rs 500000. Pay the processing fee to claim,1,English,train
+Urgent: verify your password at this link or your account will be closed today,1,English,train
+Work from home and earn 80000 weekly. Pay registration fee first,1,English,validation
+You are selected for a fully funded scholarship. Send 3000 rupees to confirm your seat,1,English,test
+"I am your boss, buy gift cards quickly and send me the codes",1,English,train
+Your parcel is held. Pay customs charges by clicking this link,1,English,train
+Share the 6 digit code we sent you to keep your WhatsApp active,1,English,train
+"Limited offer: iPhone for Rs 5000, send advance payment now",1,English,validation
+Your email will be deleted within 24 hours. Login here to confirm,1,English,test
+Dear customer update your ATM card details immediately,1,English,train
+"Hi it is me, my phone broke, please send money to this new number urgently",1,English,train
+Job offer without interview. Deposit security amount to get your joining letter,1,English,train
+You have received a government grant. Reply with your CNIC and bank details,1,English,validation
+"Class will start at 9 tomorrow, please bring your notebook",0,English,train
+Can you send me the photo from yesterday,0,English,train
+Your order has been delivered. Thank you for shopping with us,0,English,train
+"Mum says dinner is ready, come home soon",0,English,validation
+The library will remain closed on Sunday,0,English,test
+"Never share your OTP or password with anyone, says our bank",0,English,train
+Here are the notes for chapter 3 of physics,0,English,train
+"Happy birthday, have a wonderful year",0,English,train
+The meeting is moved to Monday afternoon,0,English,validation
+Your application was received. We will reply in a few weeks,0,English,test
+"I reached home safely, do not worry",0,English,train
+Please return my book when you finish it,0,English,train
+The teacher uploaded the exam timetable on the notice board,0,English,train
+Shall we study maths together this evening,0,English,validation
+"Aap ka account band ho gaya hai, abhi apna OTP bhejein",1,Roman Urdu,train
+"Mubarak ho aap ne inaam jeeta hai, fees jama karwayein",1,Roman Urdu,train
+Foran is link par apna password verify karein warna account band ho jayega,1,Roman Urdu,train
+"Ghar bethe lakhon kamayein, pehle registration fees bhejein",1,Roman Urdu,validation
+Scholarship confirm karne ke liye 2000 rupay easypaisa karein,1,Roman Urdu,test
+"Main bank se baat kar raha hoon, apna ATM pin batayein",1,Roman Urdu,train
+"Aap ko sarkari imdad mili hai, apna shanakhti card number bhejein",1,Roman Urdu,train
+"Jaldi paise bhejo mera number naya hai, baad mein bataunga",1,Roman Urdu,train
+"Aap ka parcel ruka hua hai, charges ada karne ke liye click karein",1,Roman Urdu,validation
+"Aaj hi advance payment karein, offer khatam hone wala hai",1,Roman Urdu,test
+Aap ko jo code aya hai woh mujhe bhej dein,1,Roman Urdu,train
+Naukri pakki hai bas security fees jama karwa dein,1,Roman Urdu,train
+"Kal class nau bajay hogi, kitab le aana",0,Roman Urdu,train
+Ammi ne kaha hai khana tayar hai,0,Roman Urdu,train
+"Main ghar pohanch gayi hoon, fikar na karein",0,Roman Urdu,train
+Kal ki photo mujhe bhej dena,0,Roman Urdu,validation
+"Salgirah mubarak ho, khush raho",0,Roman Urdu,test
+Aaj shaam ko mil kar maths parhein ge,0,Roman Urdu,train
+Bank kehta hai apna OTP kisi ko na batayein,0,Roman Urdu,train
+Mera notes wapas kar dena jab parh lo,0,Roman Urdu,train
+Itwar ko library band rahegi,0,Roman Urdu,validation
+"Aap ki darkhwast mil gayi hai, jald jawab den ge",0,Roman Urdu,test
+Bazar se doodh aur roti le aana,0,Roman Urdu,train
+Imtihan ka timetable lag gaya hai,0,Roman Urdu,train
+آپ کا اکاؤنٹ بند ہو گیا ہے، فوراً اپنا او ٹی پی بھیجیں,1,Urdu,train
+مبارک ہو آپ نے انعام جیتا ہے، فیس جمع کروائیں,1,Urdu,train
+اس لنک پر اپنا پاس ورڈ درج کریں ورنہ اکاؤنٹ بند ہو جائے گا,1,Urdu,train
+گھر بیٹھے لاکھوں کمائیں، پہلے رجسٹریشن فیس بھیجیں,1,Urdu,validation
+وظیفہ حاصل کرنے کے لیے دو ہزار روپے بھیجیں,1,Urdu,test
+میں بینک سے بول رہا ہوں، اپنا اے ٹی ایم پن بتائیں,1,Urdu,train
+آپ کو سرکاری امداد ملی ہے، اپنا شناختی کارڈ نمبر بھیجیں,1,Urdu,train
+جلدی پیسے بھیجو یہ میرا نیا نمبر ہے,1,Urdu,train
+آپ کا پارسل رکا ہوا ہے، چارجز ادا کریں,1,Urdu,validation
+آپ کو جو کوڈ آیا ہے وہ مجھے بھیج دیں,1,Urdu,test
+کل کلاس نو بجے ہو گی، کتاب لے آنا,0,Urdu,train
+امی نے کہا ہے کھانا تیار ہے,0,Urdu,train
+میں خیریت سے گھر پہنچ گئی ہوں,0,Urdu,train
+سالگرہ مبارک ہو,0,Urdu,validation
+اپنا او ٹی پی کسی کو نہ بتائیں,0,Urdu,test
+آج شام مل کر پڑھیں گے,0,Urdu,train
+اتوار کو لائبریری بند رہے گی,0,Urdu,train
+بازار سے دودھ لے آنا,0,Urdu,train
+امتحان کا ٹائم ٹیبل لگ گیا ہے,0,Urdu,validation
+میری کتاب واپس کر دینا,0,Urdu,test
